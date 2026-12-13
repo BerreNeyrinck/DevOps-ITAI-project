@@ -34,11 +34,10 @@ services:
       - ./jellyfin_media/config:/config
     labels:
       - traefik.enable=true
-      - traefik.http.services.jellyfin.loadbalancer.server.port=8096
       # Funnel access
+      - traefik.http.services.jellyfin.loadbalancer.server.port=8096
       - traefik.http.routers.jellyfin-funnel.rule=Host(`berre-laptop.taila58ede.ts.net`) && PathPrefix(`/jellyfin`)
       - traefik.http.routers.jellyfin-funnel.entrypoints=funnel
-      - traefik.http.routers.jellyfin-funnel.middlewares=my-auth@docker
       - traefik.http.routers.jellyfin-funnel.service=jellyfin
 
   # MongoDB (Internal only)
@@ -65,8 +64,8 @@ services:
       - api
     labels:
       - traefik.enable=true
-      - traefik.http.services.pokedex.loadbalancer.server.port=80
       # Funnel access
+      - traefik.http.services.pokedex.loadbalancer.server.port=80
       - traefik.http.routers.pokedex-funnel.rule=Host(`berre-laptop.taila58ede.ts.net`) && PathPrefix(`/pokedex`)
       - traefik.http.routers.pokedex-funnel.entrypoints=funnel
       - traefik.http.routers.pokedex-funnel.service=pokedex
@@ -84,7 +83,6 @@ services:
       - ./portfolio:/usr/share/nginx/html
     labels:
       - traefik.enable=true
-      - traefik.http.services.portfolio.loadbalancer.server.port=80
       # Funnel access (no basicauth so recruiters can view it)
       - traefik.http.routers.portfolio-funnel.rule=Host(`berre-laptop.taila58ede.ts.net`) && PathPrefix(`/portfolio`)
       - traefik.http.routers.portfolio-funnel.entrypoints=funnel
@@ -93,7 +91,7 @@ services:
 
   # Borg Backup UI (Password protected)
   borg-ui:
-    image: ainullcode/borg-ui:latest
+    image: ainullcode/borg-ui:2
     restart: unless-stopped
     environment:
       - TZ=Europe/Brussels
@@ -106,8 +104,8 @@ services:
       - ./borg-repos:/local/repos
     labels:
       - traefik.enable=true
-      - traefik.http.services.borg.loadbalancer.server.port=8081
       # Funnel access
+      - traefik.http.services.borg.loadbalancer.server.port=8081
       - traefik.http.routers.borg-funnel.rule=Host(`berre-laptop.taila58ede.ts.net`) 
       - traefik.http.routers.borg-funnel.entrypoints=funnel-borg # funnel-borg = 8082 ipv 8080
       - traefik.http.routers.borg-funnel.middlewares=my-auth@docker
@@ -120,7 +118,6 @@ services:
       - ./uitleg:/usr/share/nginx/html
     labels:
       - traefik.enable=true
-      - traefik.http.services.uitleg.loadbalancer.server.port=80
       # Funnel access
       - traefik.http.routers.uitleg-funnel.rule=Host(`berre-laptop.taila58ede.ts.net`) && PathPrefix(`/uitleg`)
       - traefik.http.routers.uitleg-funnel.entrypoints=funnel

@@ -3,8 +3,8 @@
   <BaseUrl>/jellyfin</BaseUrl>
   <EnableHttps>false</EnableHttps>
   <RequireHttps>false</RequireHttps>
-  <CertificatePath>admin</CertificatePath>
-  <CertificatePassword>PaswoordDevOps2026-27</CertificatePassword>
+  <CertificatePath />
+  <CertificatePassword />
   <InternalHttpPort>8096</InternalHttpPort>
   <InternalHttpsPort>8920</InternalHttpsPort>
   <PublicHttpPort>8096</PublicHttpPort>

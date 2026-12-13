@@ -72,19 +72,22 @@ Het volledige systeem wordt vanuit de hoofdmap van het project met Docker Compos
 
 ```powershell
 tailscale funnel -bg 8080 #(poort van traefik!)
-tailscale funnel --bg --https=8443  http://127.0.0.1:8082 #(poort van Borg)
-docker compose up -d --build
+tailscale funnel --bg --https=8443 8082 #(poort van Borg)
+docker compose up -d
 docker compose ps
 ```
 
 Elke service krijgt een netwerk socket gebaseerd op de URL die we krijgen van tailscale funnel. Hiernaast werken we ook met "pathprefix" zodat we de meeste services mooi kunnen aanroepen via "tailscale URL / service-naam"
+
+*NOTE-to-self: Het tweede funnel command heeft de extra parameter omdat we MOETEN specifyen dat het niet*
+*poort 443 is. Anders replacen we gewoon de originele funnel*
 
 ## Van lokale deployment naar tailscale:
 ## Funnel
 
 commands:
 ``` 
-    tailscale funnel --bg --https=443   http://127.0.0.1:8080   # general
+    tailscale funnel --bg 8080   # general
     tailscale funnel --bg --https=8443  http://127.0.0.1:8082   # borg
     tailscale funnel status
 ```
@@ -92,15 +95,11 @@ Guide:
 https://tailscale.com/docs/features/tailscale-funnel 
 
 Eerste setup van tailscale funnel
-
 1. Funnel enabelen op het tailnet
 2. URL zoeken dat ons gegeven wordt via de funnel
 3. URL van elke service veranderen van localhost naar de tailscale URL
    1. mogelijke stripping doen van het pad om ervoor te zorgen dat er geen conflict
       ontstaat bij het ophalen van de data van de services.
-
-We zeggen "website moet gelijk zijn aan *.ts.net && moet eindigen met de prefix "..."
-
 
 ## belangrijke notities over funnel
 
