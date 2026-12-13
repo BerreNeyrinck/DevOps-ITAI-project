@@ -170,3 +170,34 @@ PRAGMA temp_store=2;
 [2026-12-13 11:37:05.649 +00:00] [WRN] [47] Emby.Server.Implementations.HttpServer.WebSocketConnection: WS "172.24.0.7" error receiving data: "The remote party closed the WebSocket connection without completing the close handshake."
 [2026-12-13 11:37:05.669 +00:00] [INF] [47] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "172.24.0.7" closed
 [2026-12-13 11:38:05.688 +00:00] [INF] [49] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:39:05.702 +00:00] [INF] [49] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:40:05.716 +00:00] [INF] [34] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:41:05.730 +00:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:42:05.735 +00:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:43:05.744 +00:00] [INF] [28] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:44:05.752 +00:00] [INF] [27] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:45:05.763 +00:00] [INF] [26] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:46:05.773 +00:00] [INF] [30] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:47:05.784 +00:00] [INF] [36] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:48:05.796 +00:00] [INF] [32] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:49:05.835 +00:00] [INF] [33] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:50:05.846 +00:00] [INF] [32] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:51:05.855 +00:00] [INF] [54] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:52:05.867 +00:00] [INF] [35] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:53:05.872 +00:00] [INF] [54] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:54:05.879 +00:00] [INF] [32] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:55:05.891 +00:00] [INF] [36] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:56:05.897 +00:00] [INF] [28] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:57:05.909 +00:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:58:05.917 +00:00] [INF] [27] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 11:59:05.941 +00:00] [INF] [23] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:00:05.956 +00:00] [INF] [36] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:01:05.969 +00:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:02:05.978 +00:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:03:05.991 +00:00] [INF] [56] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:04:06.002 +00:00] [INF] [60] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:05:06.014 +00:00] [INF] [61] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:06:06.021 +00:00] [INF] [64] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:07:06.043 +00:00] [INF] [65] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:08:06.054 +00:00] [INF] [61] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
+[2026-12-13 12:09:06.065 +00:00] [INF] [55] Emby.Server.Implementations.IO.LibraryMonitor: "log" ("/media/movies/config/log") will be refreshed.
